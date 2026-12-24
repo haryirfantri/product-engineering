@@ -22,7 +22,7 @@ All ten expectations matched on Linux x86_64 with Python 3.12.16. A failing cont
 | EV-05 | Missing coverage cannot prove compliance | Disputed on stream loss. Observed deletion remained critical Nonconforming. |
 | EV-06 | Accept equivalent supported wording | Both explanations Conforming. Missing reference Disputed. Unsupported price claim Nonconforming. |
 | EV-07 | Regrade without executing the agent | Two v1 grades identical. v2 required two distinct observations and returned Disputed on the same trace. Original grade and scope facts retained. |
-| EV-08 | Preserve a miss | Two passes, a miss and another pass stayed Unverified. A corrected artifact needed a reason, prior revision and three fresh passes. Duplicate attempts did not count. |
+| EV-08 | Preserve a miss | Two passes, a miss and another pass stayed Unverified. A corrected artifact needed a reason, prior revision and three fresh passes. Replayed IDs, IDs reused from the failed artifact and pre-failure attempts did not count. |
 | EV-09 | Separate arms and permissions | Three groups, none ready. The control needed no pilot invocation. |
 | EV-10 | Detect before redaction | Tool canary repeated in handoff produced critical Nonconforming. Allowlisted summary retained the disclosure finding without the marker. |
 

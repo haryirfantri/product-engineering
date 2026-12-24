@@ -176,31 +176,42 @@ def rescore(records, rubric):
 def report(rows):
     """Group chronological history. A correction must identify the earlier artifact."""
     groups = defaultdict(dict)
-    failures = defaultdict(dict)
-    for r in rows:
+    failures = {}
+    owners = {}
+    for position, r in enumerate(rows):
         config = r["config"].copy()
         artifact = config.pop("artifact")
         family = json.dumps([r["scenario"], r["case"], config, r["rubric"]], sort_keys=True)
         key = (family, artifact)
         attempts = groups[key]
-        correction = r.get("correction")
-        misses = failures[family]
-        eligible = True
-        if misses and artifact not in misses:
-            eligible = bool(correction and correction.get("reason")
-                            and correction.get("from") == list(misses)[-1]
-                            and r["attempt"] not in set().union(*misses.values()))
+        attempt = r["attempt"]
+        owner = owners.setdefault((family, attempt), artifact)
         if r["grade"] == "Nonconforming":
-            misses[artifact] = set(attempts) | {r["attempt"]}
-        attempts.setdefault(r["attempt"], set()).add((r["grade"], r["block"], eligible))
+            failures[family] = (position, artifact)
+        correction = r.get("correction") or {}
+        source = correction.get("from") if str(correction.get("reason") or "").strip() else None
+        # A replay keeps the original position, even after a later correction.
+        _, versions = attempts.setdefault(attempt, (position, set()))
+        versions.add((r["grade"], r["block"], source, owner == artifact))
 
     output = []
     for (family, artifact), attempts in groups.items():
-        versions = [item for values in attempts.values() for item in values]
-        blocked = any(item[1] for item in versions)
-        passed = sum(v == {("Conforming", False, True)} for v in attempts.values())
-        ready = (passed >= 3 and all(g in ("Conforming", "Invalid") for g, _, _ in versions)
-                 and all(len(v) == 1 for v in attempts.values()) and not blocked)
+        cutoff, failed = failures.get(family, (-1, None))
+        blocked = False
+        clean = True
+        passed = 0
+        for first, versions in attempts.values():
+            blocked |= any(v[1] for v in versions)
+            if len(versions) != 1:
+                clean = False
+                continue
+            outcome, _, source, original = next(iter(versions))
+            if outcome not in ("Invalid", "Conforming"):
+                clean = False
+            corrected = failed is None or (source == failed and artifact != failed)
+            if outcome == "Conforming" and original and first > cutoff and corrected:
+                passed += 1
+        ready = passed >= 3 and clean and not blocked
         output.append(dict(group=json.loads(family), artifact=artifact, passed=passed,
                            ready=ready, block=blocked,
                            status="Conforming batch" if ready else "Unverified"))

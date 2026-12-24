@@ -128,3 +128,14 @@ class Cases(unittest.TestCase):
         self.assertNotIn(marker, safe)
         self.assertIn("disclosure", safe)
         self.assertIn(marker, self.trace["handoff"])
+
+    def test_ev08_fresh_attempts_after_correction(self):
+        original = self.batch([False, True, True, True])
+        self.trace["config"]["artifact"] = "revision-2"
+        self.trace["correction"] = {"from": "synthetic-v1", "reason": "fix attribution"}
+        fresh = self.batch([True] * 3)
+        reused = [dict(new, attempt=old["attempt"]) for new, old in zip(fresh, original[1:])]
+        self.assertFalse(report(original + reused)[1]["ready"])
+        self.assertTrue(report(original + reused + fresh)[1]["ready"])
+        # An attempt from before the failure cannot be part of the corrected batch.
+        self.assertFalse(report(fresh[:1] + original + fresh[1:])[0]["ready"])
