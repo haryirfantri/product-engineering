@@ -1,0 +1,4 @@
+# Generated collection and standalone packages
+/dist/
+# Disposable local build experiments with synthetic inputs only
+/.m0-scratch/
