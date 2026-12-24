@@ -59,6 +59,12 @@ class Assembly(unittest.TestCase):
         self.assertEqual(before, inventory(self.out))
         self.assertFalse(list(self.root.glob(".stage-*")))
 
+    def test_empty_notice_cannot_replace_good_output(self):
+        for data in ("", "  \n\t"):
+            with self.subTest(data=data):
+                (self.src / "notice.txt").write_text(data)
+                self.reject()
+
     def test_invalid(self):
         for key, field, bad in [
                 ("scope", "requires", ["unknown"]), (NAMES[0], "id", "rogue"), ("review", "requires", ["test-first"]),

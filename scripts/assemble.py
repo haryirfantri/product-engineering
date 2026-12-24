@@ -163,7 +163,10 @@ def build(src, rows, output):
                 require(source.is_file() and not source.is_symlink(), f"missing input: {filename}")
                 dest = folder / row["destination"]
                 dest.parent.mkdir(parents=True, exist_ok=True)
-                dest.write_bytes(source.read_bytes())
+                data = source.read_bytes()
+                if row["kind"] == "notice":
+                    require(data.decode("utf-8-sig").strip(), f"empty notice: {filename}")
+                dest.write_bytes(data)
                 dest.chmod(0o644)
             paths = {r["id"]: r["destination"] for r in resources}
             declared = {r["destination"]: {paths[d] for d in r["requires"]} for r in resources}
