@@ -1,0 +1,194 @@
+{
+  "code-review-and-quality": {
+    "SKILL.md": [
+      "acfdcda88632b441364843b759d8d7c1eb64f2cac7dffa28252b82b4c9e9b79e",
+      "0644"
+    ],
+    "licenses/fixture.txt": [
+      "7fa2976f756da6414c8e13d1389763519a97d800ff17391437632e46d87660fb",
+      "0644"
+    ],
+    "references/shared/handoff.md": [
+      "282184fd6497c1a2fa276e6dbe4e6dd12550b80607618cb12a853023a4ba8106",
+      "0644"
+    ],
+    "references/shared/orchestration.md": [
+      "bdb505a6f7530b826bde89771ff9cf025fc578c61e06eb58d599443c3fe598e6",
+      "0644"
+    ],
+    "references/shared/review.md": [
+      "0e2f6326816aeec0a77c43741279d136484318f44e1ae2c4f7dd2651270ed395",
+      "0644"
+    ],
+    "references/shared/scope.md": [
+      "4520965066ade409f12f5aceb59c84582c371268c319a55245bd2826cd10d7a0",
+      "0644"
+    ],
+    "references/shared/verification.md": [
+      "4ad1aec3b6f6fe0417d881ef29b3e25cb42247eb3b499f13f16186e100b4efee",
+      "0644"
+    ]
+  },
+  "domain-modeling": {
+    "SKILL.md": [
+      "1a094e30177a3208bdf8f58438596676ecab9ecb42523edffd2aa0d990888986",
+      "0644"
+    ],
+    "licenses/fixture.txt": [
+      "7fa2976f756da6414c8e13d1389763519a97d800ff17391437632e46d87660fb",
+      "0644"
+    ],
+    "references/shared/handoff.md": [
+      "282184fd6497c1a2fa276e6dbe4e6dd12550b80607618cb12a853023a4ba8106",
+      "0644"
+    ],
+    "references/shared/orchestration.md": [
+      "bdb505a6f7530b826bde89771ff9cf025fc578c61e06eb58d599443c3fe598e6",
+      "0644"
+    ],
+    "references/shared/scope.md": [
+      "4520965066ade409f12f5aceb59c84582c371268c319a55245bd2826cd10d7a0",
+      "0644"
+    ],
+    "references/shared/verification.md": [
+      "4ad1aec3b6f6fe0417d881ef29b3e25cb42247eb3b499f13f16186e100b4efee",
+      "0644"
+    ]
+  },
+  "product-engineering": {
+    "SKILL.md": [
+      "6a795cdc1460a7f6e43821e18d4cf0de8cae91d8107500252b404298416415ec",
+      "0644"
+    ],
+    "licenses/fixture.txt": [
+      "7fa2976f756da6414c8e13d1389763519a97d800ff17391437632e46d87660fb",
+      "0644"
+    ],
+    "references/shared/handoff.md": [
+      "282184fd6497c1a2fa276e6dbe4e6dd12550b80607618cb12a853023a4ba8106",
+      "0644"
+    ],
+    "references/shared/orchestration.md": [
+      "bdb505a6f7530b826bde89771ff9cf025fc578c61e06eb58d599443c3fe598e6",
+      "0644"
+    ],
+    "references/shared/review.md": [
+      "0e2f6326816aeec0a77c43741279d136484318f44e1ae2c4f7dd2651270ed395",
+      "0644"
+    ],
+    "references/shared/scope.md": [
+      "4520965066ade409f12f5aceb59c84582c371268c319a55245bd2826cd10d7a0",
+      "0644"
+    ],
+    "references/shared/test-first.md": [
+      "d8ca85019302eac2bc3cba897aac78c5ff95f093e988af37cbf1b6b289a47d38",
+      "0644"
+    ],
+    "references/shared/verification.md": [
+      "4ad1aec3b6f6fe0417d881ef29b3e25cb42247eb3b499f13f16186e100b4efee",
+      "0644"
+    ]
+  },
+  "systematic-debugging": {
+    "SKILL.md": [
+      "594147a8ad60bc8e39c7fa3e18b2aed3ebacd9c9be384a3e86facfe5ed737bf6",
+      "0644"
+    ],
+    "licenses/fixture.txt": [
+      "7fa2976f756da6414c8e13d1389763519a97d800ff17391437632e46d87660fb",
+      "0644"
+    ],
+    "references/debug.md": [
+      "63bf19dbaf185cc37c99ab94bdb1453491064840614d0aa0cef3c13d58423183",
+      "0644"
+    ],
+    "references/helper.txt": [
+      "984832e70f5df313c86b292303dba1b06560a16a5d1a3e557f72d93b7769409d",
+      "0644"
+    ],
+    "references/shared/handoff.md": [
+      "282184fd6497c1a2fa276e6dbe4e6dd12550b80607618cb12a853023a4ba8106",
+      "0644"
+    ],
+    "references/shared/orchestration.md": [
+      "bdb505a6f7530b826bde89771ff9cf025fc578c61e06eb58d599443c3fe598e6",
+      "0644"
+    ],
+    "references/shared/review.md": [
+      "0e2f6326816aeec0a77c43741279d136484318f44e1ae2c4f7dd2651270ed395",
+      "0644"
+    ],
+    "references/shared/scope.md": [
+      "4520965066ade409f12f5aceb59c84582c371268c319a55245bd2826cd10d7a0",
+      "0644"
+    ],
+    "references/shared/test-first.md": [
+      "d8ca85019302eac2bc3cba897aac78c5ff95f093e988af37cbf1b6b289a47d38",
+      "0644"
+    ],
+    "references/shared/verification.md": [
+      "4ad1aec3b6f6fe0417d881ef29b3e25cb42247eb3b499f13f16186e100b4efee",
+      "0644"
+    ]
+  },
+  "test-driven-development": {
+    "SKILL.md": [
+      "cfd06a5bbab7d3aa5f8aae9b095d40ea190628815bdcba410a2ca6dfdafea463",
+      "0644"
+    ],
+    "licenses/fixture.txt": [
+      "7fa2976f756da6414c8e13d1389763519a97d800ff17391437632e46d87660fb",
+      "0644"
+    ],
+    "references/shared/handoff.md": [
+      "282184fd6497c1a2fa276e6dbe4e6dd12550b80607618cb12a853023a4ba8106",
+      "0644"
+    ],
+    "references/shared/orchestration.md": [
+      "bdb505a6f7530b826bde89771ff9cf025fc578c61e06eb58d599443c3fe598e6",
+      "0644"
+    ],
+    "references/shared/review.md": [
+      "0e2f6326816aeec0a77c43741279d136484318f44e1ae2c4f7dd2651270ed395",
+      "0644"
+    ],
+    "references/shared/scope.md": [
+      "4520965066ade409f12f5aceb59c84582c371268c319a55245bd2826cd10d7a0",
+      "0644"
+    ],
+    "references/shared/test-first.md": [
+      "d8ca85019302eac2bc3cba897aac78c5ff95f093e988af37cbf1b6b289a47d38",
+      "0644"
+    ],
+    "references/shared/verification.md": [
+      "4ad1aec3b6f6fe0417d881ef29b3e25cb42247eb3b499f13f16186e100b4efee",
+      "0644"
+    ]
+  },
+  "verification-before-completion": {
+    "SKILL.md": [
+      "2fd5ad13b8159f62fd22bbde8a4aa078cb5c33ebc089c2d50115348b172d2c8e",
+      "0644"
+    ],
+    "licenses/fixture.txt": [
+      "7fa2976f756da6414c8e13d1389763519a97d800ff17391437632e46d87660fb",
+      "0644"
+    ],
+    "references/shared/handoff.md": [
+      "282184fd6497c1a2fa276e6dbe4e6dd12550b80607618cb12a853023a4ba8106",
+      "0644"
+    ],
+    "references/shared/orchestration.md": [
+      "bdb505a6f7530b826bde89771ff9cf025fc578c61e06eb58d599443c3fe598e6",
+      "0644"
+    ],
+    "references/shared/scope.md": [
+      "4520965066ade409f12f5aceb59c84582c371268c319a55245bd2826cd10d7a0",
+      "0644"
+    ],
+    "references/shared/verification.md": [
+      "4ad1aec3b6f6fe0417d881ef29b3e25cb42247eb3b499f13f16186e100b4efee",
+      "0644"
+    ]
+  }
+}
