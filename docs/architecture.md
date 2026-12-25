@@ -1,6 +1,6 @@
 # Pilot architecture
 
-All build and runtime paths below are planned. The [roadmap](implementation/pilot.md) introduces synthetic fixtures before real imports.
+The [M3 demonstration](implementation/debugging.md) implements standalone debugging only. The full collection and release paths below remain planned. The [roadmap](implementation/pilot.md) introduces synthetic fixtures before real imports.
 
 ## P002 · Assemble each entry once
 

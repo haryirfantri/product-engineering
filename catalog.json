@@ -1,0 +1,93 @@
+{
+  "collection": "product-engineering",
+  "resources": [
+    {
+      "id": "systematic-debugging",
+      "source": "skills/systematic-debugging/SKILL.md",
+      "destination": "SKILL.md",
+      "kind": "entry",
+      "ownership": "local",
+      "requires": [
+        "diagnosis",
+        "scope",
+        "orchestration",
+        "handoff",
+        "verification",
+        "test-first",
+        "review"
+      ],
+      "notices": [
+        "mit"
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "source": "skills/systematic-debugging/references/diagnosis.md",
+      "destination": "references/diagnosis.md",
+      "kind": "resource",
+      "ownership": "adapt",
+      "requires": [],
+      "notices": [
+        "mit"
+      ]
+    },
+    {
+      "id": "mit",
+      "source": "licenses/obra-superpowers/LICENSE",
+      "destination": "licenses/obra-superpowers/LICENSE",
+      "kind": "notice",
+      "ownership": "adopt",
+      "requires": []
+    },
+    {
+      "id": "scope",
+      "source": "shared/scope.md",
+      "destination": "references/shared/scope.md",
+      "kind": "resource",
+      "ownership": "local",
+      "requires": []
+    },
+    {
+      "id": "orchestration",
+      "source": "shared/orchestration.md",
+      "destination": "references/shared/orchestration.md",
+      "kind": "resource",
+      "ownership": "local",
+      "requires": []
+    },
+    {
+      "id": "handoff",
+      "source": "shared/handoff.md",
+      "destination": "references/shared/handoff.md",
+      "kind": "resource",
+      "ownership": "local",
+      "requires": []
+    },
+    {
+      "id": "verification",
+      "source": "shared/verification.md",
+      "destination": "references/shared/verification.md",
+      "kind": "resource",
+      "ownership": "local",
+      "requires": []
+    },
+    {
+      "id": "test-first",
+      "source": "shared/test-first.md",
+      "destination": "references/shared/test-first.md",
+      "kind": "resource",
+      "ownership": "local",
+      "requires": [
+        "review"
+      ]
+    },
+    {
+      "id": "review",
+      "source": "shared/review.md",
+      "destination": "references/shared/review.md",
+      "kind": "resource",
+      "ownership": "local",
+      "requires": []
+    }
+  ]
+}

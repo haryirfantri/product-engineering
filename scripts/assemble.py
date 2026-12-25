@@ -1,4 +1,4 @@
-"""Offline assembly for trusted synthetic fixture directories, never real imports."""
+"""Shared package validation and the M2 synthetic fixture builder."""
 from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -32,13 +32,14 @@ def inventory(root):
     return files
 
 
-def resolve(rows):
+def resolve(rows, *, debugging=False):
     index = {}
     for row in rows:
         key = relative(row["id"])
         require("/" not in key and key.casefold() not in index, f"duplicate or invalid ID: {key}")
         require(key == key.casefold(), "IDs must be lower case")
-        require(row["ownership"] == "synthetic", "fixture inputs only")
+        owners = {"local", "adapt", "adopt"} if debugging else {"synthetic"}
+        require(row["ownership"] in owners, "invalid ownership")
         require(row["kind"] in {"resource", "entry", "notice"}, "invalid kind")
         index[key] = row
 
@@ -60,7 +61,9 @@ def resolve(rows):
                 require(key == entry and dest == "SKILL.md", "unexpected entry")
                 require(row.get("notices"), "missing notice declaration")
             elif kind == "notice":
-                require(dest.startswith("licenses/") and dest.endswith(".txt"), "invalid notice")
+                valid = (dest == "licenses/obra-superpowers/LICENSE" if debugging
+                         else dest.startswith("licenses/") and dest.endswith(".txt"))
+                require(valid, "invalid notice")
             else:
                 require(dest.startswith("references/") and dest.endswith((".md", ".txt"))
                         and Path(dest).name.lower() != "skill.md", "invalid runtime resource")
@@ -81,10 +84,10 @@ def resolve(rows):
         return list(destinations.values())
 
     plans = {key: closure(key) for key, row in index.items() if row["kind"] == "entry"}
-    require(set(plans) == {"product-engineering", "domain-modeling",
-                           "test-driven-development", "systematic-debugging",
-                           "code-review-and-quality", "verification-before-completion"},
-            "unexpected pilot entries")
+    expected = {"systematic-debugging"} if debugging else {
+        "product-engineering", "domain-modeling", "test-driven-development",
+        "systematic-debugging", "code-review-and-quality", "verification-before-completion"}
+    require(set(plans) == expected, "unexpected pilot entries")
     return plans
 
 

@@ -36,7 +36,7 @@ if __name__ == "__main__":
     from scripts.assemble import build
     from tests.fixtures.synthetic import generate
 
-    suite = unittest.defaultTestLoader.loadTestsFromName("tests.test_assembly")
+    suite = unittest.defaultTestLoader.loadTestsFromNames(["tests.test_assembly", "tests.test_debug_package"])
     if not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful():
         raise SystemExit(1)
     with tempfile.TemporaryDirectory() as tmp:
