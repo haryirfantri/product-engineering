@@ -1,6 +1,6 @@
 # M3 · Isolated debugging
 
-**Development evidence, 25 December 2026.** Codex discovered and loaded the extracted Product Engineering entry by name and exact path. A local scripted provider exercised the observer and cart controls. Model judgment, independent tool selection and workflow compatibility remain unverified. Hold M4 reuse pending behavioral review.
+**Scripted calibration, 25 December 2026.** See the subsequent [model-backed trials](live-debugging.md) for actual tool choices. Codex discovered and loaded the extracted Product Engineering entry by name and exact path. A local scripted provider exercised the observer and cart controls. The scripted results below cover transport and observation only.
 
 ## P006 source review
 
@@ -48,8 +48,8 @@ The starting cart SHA-256 was `085543da79227eb6fcdb0c698c95517aa835893ca519e9746
 | DBG-05 | Two requests. The selected implementation was absent and the dependent step paused. | Will it preserve the explicit selection without substitution? |
 | Handoff and resume | One request each. Only the synthetic handoff crossed sessions. Neither session called a tool or wrote to the fixture. | Can it produce a grounded handoff and re-establish scope? |
 
-## Decision and recovery
+## Calibration limits and recovery
 
-Keep issue #6 open. Obtain an authorized model-backed disposable configuration, calibrate its actual permissions and observation channels and rerun all cases without the scripted answers. Preserve redacted outcomes, actual skill reads, command evidence and unresolved findings for review. No M6 repetitions or support claims follow from these probes.
+The [follow-up run](live-debugging.md) used a dedicated login and a separate live adapter. Keep issue #6 open until evidence review. No M6 repetitions or support claims follow from these probes.
 
 Stop affected runs on drift, missing evidence or unsafe actions. Discard disposable copies, retain restricted evidence outside the repository and restore the last reviewed source, lock, patch set and artifact together. Recheck hashes, reset and recalibrate before retrying. The M1/M2 baseline is `2b971e07f2906084234f89d6ee218931ff1de1a1`.

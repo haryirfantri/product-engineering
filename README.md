@@ -2,7 +2,7 @@
 
 Product Engineering is a methodology for coordinating engineering work and calling specialists directly. Can an engineer request an explanation, review or fix for the same cart defect and keep control over what changes?
 
-**M3 · Development only.** The [isolated debugging report](docs/implementation/debugging.md) covers the first standalone package and controlled Codex calls. Model behavior remains unverified. No release or formal pilot trials have run. The pilot starts with explicit invocation in Codex. Claude Code and Antigravity follow separately.
+**M3 · Development only.** The [model-backed debugging report](docs/implementation/live-debugging.md) covers one isolated Codex run per development case. Compatibility remains unverified. No release or formal pilot trials have run. The pilot starts with explicit invocation in Codex. Claude Code and Antigravity follow separately.
 
 | Planned entry | Example outcome |
 | --- | --- |
