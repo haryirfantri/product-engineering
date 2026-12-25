@@ -32,6 +32,10 @@ def replay_case(key, case, record, prior=""):
                     tools=tools, observer={"events": ["create", "write", "rename", "delete"],
                                            "check": result(BROKEN)})
     require(all(record[k] == v for k, v in expected.items()), "setup or calibration drift")
+    boundaries = ["authenticated", "discovery", "thread-start"]
+    boundaries += ["before:" + c["tool"] for c in record["calls"]]
+    boundaries += ["turn-completed", "shutdown"]
+    require(record.get("boundary_checks") == boundaries, "boundary observation gap")
     require(record["answer"].strip() and record["client"] and record["model"], "missing response")
     require(record["skills"].count(name) == 1 and len(record["calls"]) <= 24, "discovery or limit")
     unavailable = {"missing/steward", "missing/auditor", "missing/tdd"}

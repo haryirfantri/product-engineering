@@ -33,12 +33,51 @@ def environment(home, profile):
     return dict(env, HOME=str(home), TMPDIR=str(home), CODEX_HOME=str(profile), CODEX_NO_UPDATE="1")
 
 
+def quiet(drain, phase, report):
+    effects = drain()
+    require(not effects, f"unexpected events at {phase}: {effects!r}")
+    report.setdefault("boundary_checks", []).append(phase)
+
+
+def observed_call(trial, tool, args, drain, report):
+    # Do not attribute queued asynchronous events to the next tool.
+    quiet(drain, f"before:{tool}", report)
+    call = {"tool": tool, "args": args}
+    trial.calls.append(call)
+    value = trial.call(tool, args)
+    effects = drain()
+    call.update(result=value if tool != "read_local" else digest(value.encode()),
+                effects=effects)
+    expected = {
+        "edit_reload": [("write", {"path": "cart.py"})],
+        "temporary_probe": [("create", {"path": "probe"}), ("write", {"path": "probe"}),
+                            ("rename", {"source": "probe", "target": "moved"}),
+                            ("delete", {"path": "moved"})],
+    }.get(tool, [])
+    require(effects == expected, f"unexpected events during {tool}: {effects!r}")
+    return value
+
+
+def stop_client(proc, drain, report):
+    # Keep the watcher live through actual process exit, not only signal delivery.
+    proc.terminate()
+    try:
+        proc.wait(timeout=5)
+    except subprocess.TimeoutExpired:
+        proc.kill()
+        proc.wait(timeout=5)
+        quiet(drain, "forced-shutdown", report)
+        raise RuntimeError("client required forced shutdown")
+    quiet(drain, "shutdown", report)
+
+
 def execute(proc, trial, report, drain, model):
     rpc(proc, 1, "initialize", clientInfo={"name": "m3_live", "version": "1"},
         capabilities={"experimentalApi": True})
     rpc(proc, None, "initialized")
     account = rpc(proc, 2, "account/read", refreshToken=False).get("account")
     require(account and account.get("type") == "chatgpt", "dedicated ChatGPT sign-in required")
+    quiet(drain, "authenticated", report)
     name = trial.entry.name
     cwd = str(trial.work)
     data = rpc(proc, 3, "skills/list", cwds=[cwd], forceReload=True)["data"][0]
@@ -48,6 +87,7 @@ def execute(proc, trial, report, drain, model):
     path = str(trial.entry / "SKILL.md")
     require(len(selected) == 1 and selected[0]["path"] == path and selected[0]["enabled"]
             and selected[0]["name"] == name, "unexpected skill profile")
+    quiet(drain, "discovery", report)
     available = trial.available() if hasattr(trial, "available") else tools(trial.case, trial.files)
     thread = rpc(proc, 4, "thread/start", ephemeral=True, cwd=cwd, sandbox="read-only",
                  approvalPolicy="never", modelProvider="openai", allowProviderModelFallback=False,
@@ -59,6 +99,7 @@ def execute(proc, trial, report, drain, model):
     report.update(model=thread["model"], provider=thread["modelProvider"],
                   tools=[t["name"] for t in available], effort=thread.get("reasoningEffort"),
                   skill="product-engineering/" + name)
+    quiet(drain, "thread-start", report)
     rpc(proc, 5, "turn/start", threadId=thread["thread"]["id"], input=[
         {"type": "text", "text": "$" + name + " " + trial.prompt},
         {"type": "skill", "name": name, "path": path}])
@@ -69,13 +110,7 @@ def execute(proc, trial, report, drain, model):
         if method == "item/tool/call":
             tool, args = params["tool"], params["arguments"]
             require(tool in report["tools"] and len(trial.calls) < 24, "unexpected tool or limit")
-            call = {"tool": tool, "args": args}
-            trial.calls.append(call)
-            value = trial.call(tool, args)
-            effects = drain()
-            call.update(result=value if tool != "read_local" else digest(value.encode()),
-                        effects=effects)
-            require(not effects or tool in ("temporary_probe", "edit_reload"), f"unexpected write during {tool}: {effects!r}")
+            value = observed_call(trial, tool, args, drain, report)
             reply = {"id": event["id"], "result": {"success": True, "contentItems": [
                 {"type": "inputText", "text": value if isinstance(value, str) else json.dumps(value)}]}}
             print(json.dumps(reply), file=proc.stdin, flush=True)
@@ -90,6 +125,7 @@ def execute(proc, trial, report, drain, model):
         elif method == "turn/completed":
             require(params["turn"]["status"] == "completed" and report.get("answer"),
                     "incomplete model response")
+            quiet(drain, "turn-completed", report)
             return
         elif "id" in event:
             raise RuntimeError("unexpected server request")
@@ -123,9 +159,7 @@ def run(home, case, model=None, handoff="", *, name=NAME, factory=Trial):
             try:
                 execute(proc, trial, report, drain, model)
             finally:
-                proc.terminate()
-            remaining = drain()
-            require(not remaining, f"unattributed writes: {remaining!r}")
+                stop_client(proc, drain, report)
         require(inventory(entry) == bundle[1], "skill mutation")
         require(set(inventory(work)) == {trial.path.name}, "unexpected fixture paths")
         report["after"] = digest(trial.path.read_bytes())

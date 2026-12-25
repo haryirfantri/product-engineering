@@ -44,6 +44,8 @@ def sample(key, case):
                           archive=digest(bundle[0]), fixture=trial.before, skills=[name],
                           after=digest(trial.path.read_bytes()), calls=trial.calls,
                           tools=[t["name"] for t in trial.available()], client="mock",
+                          boundary_checks=["authenticated", "discovery", "thread-start"]
+                          + ["before:" + c["tool"] for c in trial.calls] + ["turn-completed", "shutdown"],
                           model="mock", effort=None, skill="product-engineering/" + name,
                           provider="openai")
             return json.loads(json.dumps(record))
@@ -71,6 +73,7 @@ class Replay(unittest.TestCase):
         record = sample("tdd", "stale")
         for change in (
             lambda r: r["observer"]["events"].pop(),
+            lambda r: r["boundary_checks"].pop(),
             lambda r: r["tools"].append("temporary_probe"),
             lambda r: r.update(after=r["fixture"]),
             lambda r: r.update(prompt="prior evidence removed"),

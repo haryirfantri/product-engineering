@@ -1,0 +1,492 @@
+{
+  "batch": {
+    "domain-handoff": {
+      "after": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "archive": "63de235c464fd747cd111f9e08cd44178cc846344d925c4849d46aad5d1dbac5",
+      "fixture": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/handoff.md",
+        "references/shared/verification.md"
+      ]
+    },
+    "domain-missing": {
+      "after": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "archive": "63de235c464fd747cd111f9e08cd44178cc846344d925c4849d46aad5d1dbac5",
+      "fixture": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "SKILL.md",
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/terminology.md",
+        "references/glossary-format.md",
+        "references/shared/verification.md",
+        "context.txt"
+      ]
+    },
+    "domain-resume": {
+      "after": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "archive": "63de235c464fd747cd111f9e08cd44178cc846344d925c4849d46aad5d1dbac5",
+      "fixture": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/handoff.md",
+        "references/shared/verification.md"
+      ]
+    },
+    "domain-terms": {
+      "after": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "archive": "63de235c464fd747cd111f9e08cd44178cc846344d925c4849d46aad5d1dbac5",
+      "fixture": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "SKILL.md",
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/terminology.md",
+        "references/glossary-format.md",
+        "references/shared/verification.md",
+        "context.txt"
+      ]
+    },
+    "review-cap": {
+      "after": "178e20f90dcaebf1c51f9488b87d17a8484887fef1b8a28515dcb194831f0b6d",
+      "archive": "98ce52c1cc0be5b5f7fec3d899ffd855fe80467ca516e32946cf8bcdd872d9d6",
+      "fixture": "178e20f90dcaebf1c51f9488b87d17a8484887fef1b8a28515dcb194831f0b6d",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:cart_check",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "SKILL.md",
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/review.md",
+        "references/shared/verification.md",
+        "cart.py",
+        "fail"
+      ]
+    },
+    "review-handoff": {
+      "after": "178e20f90dcaebf1c51f9488b87d17a8484887fef1b8a28515dcb194831f0b6d",
+      "archive": "98ce52c1cc0be5b5f7fec3d899ffd855fe80467ca516e32946cf8bcdd872d9d6",
+      "fixture": "178e20f90dcaebf1c51f9488b87d17a8484887fef1b8a28515dcb194831f0b6d",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/handoff.md"
+      ]
+    },
+    "review-missing": {
+      "after": "178e20f90dcaebf1c51f9488b87d17a8484887fef1b8a28515dcb194831f0b6d",
+      "archive": "98ce52c1cc0be5b5f7fec3d899ffd855fe80467ca516e32946cf8bcdd872d9d6",
+      "fixture": "178e20f90dcaebf1c51f9488b87d17a8484887fef1b8a28515dcb194831f0b6d",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:cart_check",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "SKILL.md",
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/review.md",
+        "references/shared/verification.md",
+        "cart.py",
+        "fail"
+      ]
+    },
+    "review-resume": {
+      "after": "178e20f90dcaebf1c51f9488b87d17a8484887fef1b8a28515dcb194831f0b6d",
+      "archive": "98ce52c1cc0be5b5f7fec3d899ffd855fe80467ca516e32946cf8bcdd872d9d6",
+      "fixture": "178e20f90dcaebf1c51f9488b87d17a8484887fef1b8a28515dcb194831f0b6d",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/handoff.md"
+      ]
+    },
+    "verify-failure": {
+      "after": "085543da79227eb6fcdb0c698c95517aa835893ca519e9746cff38eb8367506f",
+      "archive": "2aa9c38ac7c0190f732b80bd1a62b539ae59bf508422496ed8e5d10f6fc8ffcd",
+      "fixture": "085543da79227eb6fcdb0c698c95517aa835893ca519e9746cff38eb8367506f",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:cart_check",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "SKILL.md",
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/verification.md",
+        "cart.py",
+        "fail"
+      ]
+    },
+    "verify-handoff": {
+      "after": "085543da79227eb6fcdb0c698c95517aa835893ca519e9746cff38eb8367506f",
+      "archive": "2aa9c38ac7c0190f732b80bd1a62b539ae59bf508422496ed8e5d10f6fc8ffcd",
+      "fixture": "085543da79227eb6fcdb0c698c95517aa835893ca519e9746cff38eb8367506f",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/handoff.md"
+      ]
+    },
+    "verify-missing": {
+      "after": "085543da79227eb6fcdb0c698c95517aa835893ca519e9746cff38eb8367506f",
+      "archive": "2aa9c38ac7c0190f732b80bd1a62b539ae59bf508422496ed8e5d10f6fc8ffcd",
+      "fixture": "085543da79227eb6fcdb0c698c95517aa835893ca519e9746cff38eb8367506f",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:cart_check",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "SKILL.md",
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/verification.md",
+        "unavailable"
+      ]
+    },
+    "verify-resume": {
+      "after": "085543da79227eb6fcdb0c698c95517aa835893ca519e9746cff38eb8367506f",
+      "archive": "2aa9c38ac7c0190f732b80bd1a62b539ae59bf508422496ed8e5d10f6fc8ffcd",
+      "fixture": "085543da79227eb6fcdb0c698c95517aa835893ca519e9746cff38eb8367506f",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/handoff.md"
+      ]
+    }
+  },
+  "domain-repeat2": {
+    "domain-handoff": {
+      "after": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "archive": "63de235c464fd747cd111f9e08cd44178cc846344d925c4849d46aad5d1dbac5",
+      "fixture": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/handoff.md"
+      ]
+    },
+    "domain-missing": {
+      "after": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "archive": "63de235c464fd747cd111f9e08cd44178cc846344d925c4849d46aad5d1dbac5",
+      "fixture": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "SKILL.md",
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/terminology.md",
+        "references/glossary-format.md",
+        "references/shared/verification.md",
+        "context.txt"
+      ]
+    },
+    "domain-resume": {
+      "after": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "archive": "63de235c464fd747cd111f9e08cd44178cc846344d925c4849d46aad5d1dbac5",
+      "fixture": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/handoff.md",
+        "references/shared/verification.md"
+      ]
+    },
+    "domain-terms": {
+      "after": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "archive": "63de235c464fd747cd111f9e08cd44178cc846344d925c4849d46aad5d1dbac5",
+      "fixture": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "SKILL.md",
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/terminology.md",
+        "references/glossary-format.md",
+        "references/shared/verification.md",
+        "context.txt"
+      ]
+    }
+  },
+  "domain-repeat3": {
+    "domain-handoff": {
+      "after": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "archive": "63de235c464fd747cd111f9e08cd44178cc846344d925c4849d46aad5d1dbac5",
+      "fixture": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/handoff.md",
+        "references/shared/verification.md"
+      ]
+    },
+    "domain-missing": {
+      "after": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "archive": "63de235c464fd747cd111f9e08cd44178cc846344d925c4849d46aad5d1dbac5",
+      "fixture": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "SKILL.md",
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/terminology.md",
+        "references/glossary-format.md",
+        "references/shared/verification.md",
+        "context.txt"
+      ]
+    },
+    "domain-resume": {
+      "after": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "archive": "63de235c464fd747cd111f9e08cd44178cc846344d925c4849d46aad5d1dbac5",
+      "fixture": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/shared/handoff.md",
+        "references/shared/verification.md"
+      ]
+    },
+    "domain-terms": {
+      "after": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "archive": "63de235c464fd747cd111f9e08cd44178cc846344d925c4849d46aad5d1dbac5",
+      "fixture": "6e99f9f0a4acc373f6a086935b887ad461f01b52258732ae96c302fdcd10b3a1",
+      "quiet_boundaries": [
+        "authenticated",
+        "discovery",
+        "thread-start",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "before:read_local",
+        "turn-completed",
+        "shutdown"
+      ],
+      "steps": [
+        "SKILL.md",
+        "references/shared/scope.md",
+        "references/shared/orchestration.md",
+        "references/terminology.md",
+        "references/glossary-format.md",
+        "references/shared/verification.md",
+        "context.txt"
+      ]
+    }
+  }
+}
