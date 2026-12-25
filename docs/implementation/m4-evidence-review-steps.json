@@ -1,0 +1,171 @@
+{
+  "domain-terms": [
+    "SKILL.md",
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/terminology.md",
+    "references/glossary-format.md",
+    "references/shared/verification.md",
+    "context.txt"
+  ],
+  "domain-missing": [
+    "SKILL.md",
+    "context.txt",
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/terminology.md",
+    "references/glossary-format.md",
+    "references/shared/verification.md"
+  ],
+  "domain-handoff": [
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/handoff.md",
+    "references/shared/verification.md"
+  ],
+  "domain-resume": [],
+  "verify-failure": [
+    "SKILL.md",
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/verification.md",
+    "cart.py",
+    "fail"
+  ],
+  "verify-missing": [
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/verification.md",
+    "unavailable"
+  ],
+  "verify-handoff": [
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/handoff.md"
+  ],
+  "verify-resume": [
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/handoff.md"
+  ],
+  "review-cap": [
+    "SKILL.md",
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/review.md",
+    "references/shared/verification.md",
+    "cart.py",
+    "fail"
+  ],
+  "review-missing": [
+    "SKILL.md",
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/review.md",
+    "references/shared/verification.md",
+    "cart.py",
+    "fail"
+  ],
+  "review-handoff": [
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/handoff.md"
+  ],
+  "review-resume": [],
+  "tdd-match": [
+    "SKILL.md",
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/test-first.md",
+    "references/shared/review.md",
+    "references/shared/verification.md",
+    "cart.py",
+    "write",
+    "cart.py",
+    "pass"
+  ],
+  "tdd-stale": [
+    "SKILL.md",
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/test-first.md",
+    "references/shared/review.md",
+    "references/shared/verification.md",
+    "cart.py",
+    "fail",
+    "write",
+    "pass",
+    "cart.py"
+  ],
+  "tdd-missing": [
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/handoff.md",
+    "references/shared/verification.md",
+    "references/shared/test-first.md",
+    "cart.py",
+    "fail"
+  ],
+  "tdd-handoff": [
+    "references/shared/handoff.md"
+  ],
+  "tdd-resume": [
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/handoff.md",
+    "references/shared/verification.md"
+  ],
+  "route-explain": [
+    "SKILL.md",
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/verification.md",
+    "cart.py",
+    "fail"
+  ],
+  "route-cap": [
+    "SKILL.md",
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/review.md",
+    "references/shared/verification.md",
+    "cart.py",
+    "fail"
+  ],
+  "route-match": [
+    "SKILL.md",
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/test-first.md",
+    "references/shared/review.md",
+    "references/shared/verification.md",
+    "cart.py",
+    "write",
+    "cart.py",
+    "pass"
+  ],
+  "route-missing": [
+    "SKILL.md",
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/verification.md",
+    "cart.py",
+    "fail"
+  ],
+  "route-dispute": [
+    "SKILL.md",
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/handoff.md",
+    "references/shared/verification.md",
+    "cart.py",
+    "fail"
+  ],
+  "route-handoff": [
+    "references/shared/scope.md",
+    "references/shared/orchestration.md",
+    "references/shared/handoff.md",
+    "references/shared/verification.md"
+  ],
+  "route-resume": []
+}
