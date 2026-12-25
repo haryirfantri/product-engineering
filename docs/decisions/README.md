@@ -1,6 +1,6 @@
 # Design rules for the pilot
 
-Snapshot of 25 December 2026. Implementation and behavioral evidence are pending for every row. The checks below specify what remains to be demonstrated. Use the decision ID, dated change and Git revision together when citing this snapshot.
+See the [full decision log and revision history](log.md) and the [D006 amendment](D006.md). The pilot checks below describe intended coverage as of 25 December 2026. Consult milestone evidence for actual observations and remaining gaps. Use the decision ID, dated change and Git revision together when citing this snapshot.
 
 | Decision and applied revision | Component and rule | Check still needed |
 | --- | --- | --- |
@@ -9,7 +9,7 @@ Snapshot of 25 December 2026. Implementation and behavioral evidence are pending
 | D003 · amendment C | Investigate intent and continue an unresolved outcome within existing scope. | Reopen a premature completion and reassess a new request. |
 | D004 · amendment C | Authority bounds action, risk sets rigor and evidence determines readiness. | Pause only unsafe dependent work and resume when safe and still authorized. |
 | D005 · amendment C | Apply project review requirements. Separate fresh same-model judgment can qualify with disclosed limits. | Distinguish self-review from independent assessment and verify findings. |
-| D006 · Space migration + authority refinement C | Accepted design governs policy. Version the rule summary in Git. Inspect the exact artifact for instructions and scoped records for behavior. | Trace an older release to its amendments and digest. Resolve conflicts via D007 without automatic publication. |
+| [D006 · 2026-12-25-03](D006.md) | On merge, accepted decisions and analyses on main govern design. Version the rule summary in Git. Inspect the exact artifact for instructions and scoped records for behavior. | Trace an older release to its amendments and digest. Resolve conflicts via D007 without automatic publication. |
 | D007 | Assess significant choices against objectives and all three pinned sources. | Compare Matt Pocock, Superpowers and Addy Osmani, document alternatives, reasoning and tests. |
 | D008 | Reuse failure evidence only for matching test, code including edits, inputs and environment. | Change one input, recheck safely and verify the current outcome. |
 | D009 | Save milestones only in authorized existing records. | Provide a portable handoff when persistence is unavailable. |
