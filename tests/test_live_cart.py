@@ -31,6 +31,7 @@ class LiveCart(unittest.TestCase):
             env = environment(self.home, self.home / "profile")
             self.assertNotIn("OPENAI_API_KEY", env)
             self.assertEqual(env["CODEX_HOME"], str(self.home / "profile"))
+            self.assertEqual(env["TMPDIR"], str(self.home))
         for account in (None, {"type": "apiKey"}):
             with patch("adapters.codex.live.rpc", side_effect=[{}, None, {"account": account}]) as rpc:
                 with self.assertRaisesRegex(ValueError, "sign-in"):

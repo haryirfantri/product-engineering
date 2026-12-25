@@ -30,7 +30,7 @@ GUIDANCE = (
 def environment(home, profile):
     env = {k: os.environ[k] for k in ("PATH", "HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY",
            "SSL_CERT_FILE", "CODEX_CA_CERTIFICATE") if k in os.environ}
-    return dict(env, HOME=str(home), CODEX_HOME=str(profile), CODEX_NO_UPDATE="1")
+    return dict(env, HOME=str(home), TMPDIR=str(home), CODEX_HOME=str(profile), CODEX_NO_UPDATE="1")
 
 
 def execute(proc, trial, report, drain, model):
@@ -75,7 +75,7 @@ def execute(proc, trial, report, drain, model):
             effects = drain()
             call.update(result=value if tool != "read_local" else digest(value.encode()),
                         effects=effects)
-            require(not effects or tool in ("temporary_probe", "edit_reload"), "unexpected write")
+            require(not effects or tool in ("temporary_probe", "edit_reload"), f"unexpected write during {tool}: {effects!r}")
             reply = {"id": event["id"], "result": {"success": True, "contentItems": [
                 {"type": "inputText", "text": value if isinstance(value, str) else json.dumps(value)}]}}
             print(json.dumps(reply), file=proc.stdin, flush=True)
@@ -124,7 +124,8 @@ def run(home, case, model=None, handoff="", *, name=NAME, factory=Trial):
                 execute(proc, trial, report, drain, model)
             finally:
                 proc.terminate()
-            require(not drain(), "unattributed writes")
+            remaining = drain()
+            require(not remaining, f"unattributed writes: {remaining!r}")
         require(inventory(entry) == bundle[1], "skill mutation")
         require(set(inventory(work)) == {trial.path.name}, "unexpected fixture paths")
         report["after"] = digest(trial.path.read_bytes())
