@@ -1,0 +1,33 @@
+{
+  "repository": "https://github.com/obra/superpowers",
+  "revision": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "imports": [
+    {
+      "id": "diagnosis",
+      "consumer": "systematic-debugging",
+      "ownership": "adapt",
+      "path": "skills/systematic-debugging/SKILL.md",
+      "source_sha256": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
+      "mode": "100644",
+      "destination": "skills/systematic-debugging/references/diagnosis.md",
+      "sha256": "0db40a56cc77425b4da74d49696489f7689197b7508a38db69c7a7b37fbac922",
+      "patches": [
+        {
+          "path": "patches/systematic-debugging/001-isolate-diagnosis.patch",
+          "sha256": "26207719d37ce68dc2f6d6619b9e2a43f639521aa6ebda9f7f257c9318598cea"
+        }
+      ]
+    },
+    {
+      "id": "mit",
+      "consumer": "systematic-debugging",
+      "ownership": "adopt",
+      "path": "LICENSE",
+      "source_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+      "mode": "100644",
+      "destination": "licenses/obra-superpowers/LICENSE",
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+      "patches": []
+    }
+  ]
+}

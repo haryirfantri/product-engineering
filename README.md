@@ -2,7 +2,7 @@
 
 Product Engineering is a methodology for coordinating engineering work and calling specialists directly. Can an engineer request an explanation, review or fix for the same cart defect and keep control over what changes?
 
-**M0 · Untested.** This repository documents the design. No packages are available and no pilot trials have run. The first pilot will use explicit invocation in Codex. Claude Code and Antigravity follow separately.
+**M3 · Development only.** The [model-backed debugging report](docs/implementation/live-debugging.md) covers one isolated Codex run per development case. Compatibility remains unverified. No release or formal pilot trials have run. The pilot starts with explicit invocation in Codex. Claude Code and Antigravity follow separately.
 
 | Planned entry | Example outcome |
 | --- | --- |
@@ -13,4 +13,4 @@ Product Engineering is a methodology for coordinating engineering work and calli
 | `code-review-and-quality` | Flag a proposed cap that breaks legitimate two-item carts. |
 | `verification-before-completion` | Report what the latest checks prove and what remains uncertain. |
 
-Each entry should support a session handoff. Start with the [pilot roadmap](docs/implementation/pilot.md) for the two workstreams after M0. See the [architecture](docs/architecture.md), [decision index](docs/decisions/README.md) and [contributor guidance](AGENTS.md).
+Each entry should support a session handoff. Start with the [pilot roadmap](docs/implementation/pilot.md) for milestone dependencies. See the [architecture](docs/architecture.md), [decision index](docs/decisions/README.md) and [contributor guidance](AGENTS.md).

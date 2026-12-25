@@ -1,0 +1,3 @@
+# Third-party material
+
+The private debugging guide in Product Engineering adapts the [Superpowers debugging skill](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md) by Jesse Vincent, copyright 2025, under the [MIT license](licenses/obra-superpowers/LICENSE). The adaptation retains investigation, comparison and hypothesis techniques. It removes host instructions, companion dependencies and mandatory edits. The [import record](upstream.lock) identifies the source and ordered patch. The local entry and shared policy are maintained here.
