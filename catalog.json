@@ -88,6 +88,113 @@
       "kind": "resource",
       "ownership": "local",
       "requires": []
+    },
+    {
+      "id": "domain-modeling",
+      "source": "skills/domain-modeling/SKILL.md",
+      "destination": "SKILL.md",
+      "kind": "entry",
+      "ownership": "local",
+      "requires": [
+        "scope",
+        "orchestration",
+        "handoff",
+        "verification",
+        "terminology",
+        "glossary-format"
+      ],
+      "notices": [
+        "matt-mit"
+      ]
+    },
+    {
+      "id": "verification-before-completion",
+      "source": "skills/verification-before-completion/SKILL.md",
+      "destination": "SKILL.md",
+      "kind": "entry",
+      "ownership": "local",
+      "requires": [
+        "scope",
+        "orchestration",
+        "handoff",
+        "verification"
+      ]
+    },
+    {
+      "id": "code-review-and-quality",
+      "source": "skills/code-review-and-quality/SKILL.md",
+      "destination": "SKILL.md",
+      "kind": "entry",
+      "ownership": "local",
+      "requires": [
+        "scope",
+        "orchestration",
+        "handoff",
+        "verification",
+        "review"
+      ]
+    },
+    {
+      "id": "test-driven-development",
+      "source": "skills/test-driven-development/SKILL.md",
+      "destination": "SKILL.md",
+      "kind": "entry",
+      "ownership": "local",
+      "requires": [
+        "scope",
+        "orchestration",
+        "handoff",
+        "verification",
+        "test-first",
+        "review"
+      ]
+    },
+    {
+      "id": "product-engineering",
+      "source": "skills/product-engineering/SKILL.md",
+      "destination": "SKILL.md",
+      "kind": "entry",
+      "ownership": "local",
+      "requires": [
+        "scope",
+        "orchestration",
+        "handoff",
+        "verification",
+        "test-first",
+        "review"
+      ]
+    },
+    {
+      "id": "terminology",
+      "source": "skills/domain-modeling/references/terminology.md",
+      "destination": "references/terminology.md",
+      "kind": "resource",
+      "ownership": "adapt",
+      "requires": [
+        "glossary-format"
+      ],
+      "notices": [
+        "matt-mit"
+      ]
+    },
+    {
+      "id": "glossary-format",
+      "source": "skills/domain-modeling/references/glossary-format.md",
+      "destination": "references/glossary-format.md",
+      "kind": "resource",
+      "ownership": "adapt",
+      "requires": [],
+      "notices": [
+        "matt-mit"
+      ]
+    },
+    {
+      "id": "matt-mit",
+      "source": "licenses/mattpocock-skills/LICENSE",
+      "destination": "licenses/mattpocock-skills/LICENSE",
+      "kind": "notice",
+      "ownership": "adopt",
+      "requires": []
     }
   ]
 }

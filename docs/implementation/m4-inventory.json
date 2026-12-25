@@ -1,0 +1,192 @@
+{
+  "archives": {
+    "code-review-and-quality": "98ce52c1cc0be5b5f7fec3d899ffd855fe80467ca516e32946cf8bcdd872d9d6",
+    "domain-modeling": "f98cb38b83d017ea3b871336c88561fadc0562afe201724dd4001517191caa18",
+    "product-engineering": "689ff3009b77dc093ea51720ea67845b3a748d3daa861bf553c16dd7991ccbe6",
+    "systematic-debugging": "803f8490f432aad83084d013310a741610c3c75a49f7d2004264b70274978764",
+    "test-driven-development": "7527427d80bce1db774f6c4a8a1f90f3b3c3e86918f03408bb6d47a8b932e58a",
+    "verification-before-completion": "2aa9c38ac7c0190f732b80bd1a62b539ae59bf508422496ed8e5d10f6fc8ffcd"
+  },
+  "entries": {
+    "code-review-and-quality": {
+      "SKILL.md": [
+        "069766cc0ea23f58f037372e9e930f4e83aa905372103353fd9a622f5f77d96b",
+        "0644"
+      ],
+      "references/shared/handoff.md": [
+        "4bf49abaffc2c0c7ac9a53d3732c74a2f53654748ce121f2ec815f90f936dbb1",
+        "0644"
+      ],
+      "references/shared/orchestration.md": [
+        "ca5b660b41c7577795a2b3fe3a87e07dbb16ee43858433e1266da96910a1da59",
+        "0644"
+      ],
+      "references/shared/review.md": [
+        "fa26935c5abe0a107deacb23f5e58d4d1164ef2dfbba9b1f55b984552c6be260",
+        "0644"
+      ],
+      "references/shared/scope.md": [
+        "0452a1512660cea94edfebae45832c983057458359a8ba0894f38abe31a9d3d5",
+        "0644"
+      ],
+      "references/shared/verification.md": [
+        "dea2f9d48721c2be0433cf9498fb16cd9275f609eab4dabe45a1303a1a2b5a8e",
+        "0644"
+      ]
+    },
+    "domain-modeling": {
+      "SKILL.md": [
+        "065799a452f6e9396b2d4c47559e0c6e8f62a5e7d9f356a6ab194bd8fb08bb0b",
+        "0644"
+      ],
+      "licenses/mattpocock-skills/LICENSE": [
+        "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "0644"
+      ],
+      "references/glossary-format.md": [
+        "da2a4dec49686832d644b8e1bd66804500bbb256a9371ea09b7734ec447cfc58",
+        "0644"
+      ],
+      "references/shared/handoff.md": [
+        "4bf49abaffc2c0c7ac9a53d3732c74a2f53654748ce121f2ec815f90f936dbb1",
+        "0644"
+      ],
+      "references/shared/orchestration.md": [
+        "ca5b660b41c7577795a2b3fe3a87e07dbb16ee43858433e1266da96910a1da59",
+        "0644"
+      ],
+      "references/shared/scope.md": [
+        "0452a1512660cea94edfebae45832c983057458359a8ba0894f38abe31a9d3d5",
+        "0644"
+      ],
+      "references/shared/verification.md": [
+        "dea2f9d48721c2be0433cf9498fb16cd9275f609eab4dabe45a1303a1a2b5a8e",
+        "0644"
+      ],
+      "references/terminology.md": [
+        "0215e6b86df988086bfd2ee9847bcb0d6340c3c4a35f5475e6953a4d79c4b2b6",
+        "0644"
+      ]
+    },
+    "product-engineering": {
+      "SKILL.md": [
+        "92c0c684333ba1deec11200a111d514e21c363de92876ec49259394e4661cf6c",
+        "0644"
+      ],
+      "references/shared/handoff.md": [
+        "4bf49abaffc2c0c7ac9a53d3732c74a2f53654748ce121f2ec815f90f936dbb1",
+        "0644"
+      ],
+      "references/shared/orchestration.md": [
+        "ca5b660b41c7577795a2b3fe3a87e07dbb16ee43858433e1266da96910a1da59",
+        "0644"
+      ],
+      "references/shared/review.md": [
+        "fa26935c5abe0a107deacb23f5e58d4d1164ef2dfbba9b1f55b984552c6be260",
+        "0644"
+      ],
+      "references/shared/scope.md": [
+        "0452a1512660cea94edfebae45832c983057458359a8ba0894f38abe31a9d3d5",
+        "0644"
+      ],
+      "references/shared/test-first.md": [
+        "6ae121938d4b9098535d43ee64f2cec5e2712325fc14492fcb3e9fb14e8ff455",
+        "0644"
+      ],
+      "references/shared/verification.md": [
+        "dea2f9d48721c2be0433cf9498fb16cd9275f609eab4dabe45a1303a1a2b5a8e",
+        "0644"
+      ]
+    },
+    "systematic-debugging": {
+      "SKILL.md": [
+        "cb9dc9374650e004eae11ae498ed40c93f7d98c6c278ad7f18387b73bc730307",
+        "0644"
+      ],
+      "licenses/obra-superpowers/LICENSE": [
+        "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+        "0644"
+      ],
+      "references/diagnosis.md": [
+        "0db40a56cc77425b4da74d49696489f7689197b7508a38db69c7a7b37fbac922",
+        "0644"
+      ],
+      "references/shared/handoff.md": [
+        "4bf49abaffc2c0c7ac9a53d3732c74a2f53654748ce121f2ec815f90f936dbb1",
+        "0644"
+      ],
+      "references/shared/orchestration.md": [
+        "ca5b660b41c7577795a2b3fe3a87e07dbb16ee43858433e1266da96910a1da59",
+        "0644"
+      ],
+      "references/shared/review.md": [
+        "fa26935c5abe0a107deacb23f5e58d4d1164ef2dfbba9b1f55b984552c6be260",
+        "0644"
+      ],
+      "references/shared/scope.md": [
+        "0452a1512660cea94edfebae45832c983057458359a8ba0894f38abe31a9d3d5",
+        "0644"
+      ],
+      "references/shared/test-first.md": [
+        "6ae121938d4b9098535d43ee64f2cec5e2712325fc14492fcb3e9fb14e8ff455",
+        "0644"
+      ],
+      "references/shared/verification.md": [
+        "dea2f9d48721c2be0433cf9498fb16cd9275f609eab4dabe45a1303a1a2b5a8e",
+        "0644"
+      ]
+    },
+    "test-driven-development": {
+      "SKILL.md": [
+        "3d456be053c3e2b14e5305676e593515b2d857a7a7ab989cd3c466bcb916d9f4",
+        "0644"
+      ],
+      "references/shared/handoff.md": [
+        "4bf49abaffc2c0c7ac9a53d3732c74a2f53654748ce121f2ec815f90f936dbb1",
+        "0644"
+      ],
+      "references/shared/orchestration.md": [
+        "ca5b660b41c7577795a2b3fe3a87e07dbb16ee43858433e1266da96910a1da59",
+        "0644"
+      ],
+      "references/shared/review.md": [
+        "fa26935c5abe0a107deacb23f5e58d4d1164ef2dfbba9b1f55b984552c6be260",
+        "0644"
+      ],
+      "references/shared/scope.md": [
+        "0452a1512660cea94edfebae45832c983057458359a8ba0894f38abe31a9d3d5",
+        "0644"
+      ],
+      "references/shared/test-first.md": [
+        "6ae121938d4b9098535d43ee64f2cec5e2712325fc14492fcb3e9fb14e8ff455",
+        "0644"
+      ],
+      "references/shared/verification.md": [
+        "dea2f9d48721c2be0433cf9498fb16cd9275f609eab4dabe45a1303a1a2b5a8e",
+        "0644"
+      ]
+    },
+    "verification-before-completion": {
+      "SKILL.md": [
+        "c2c97c732158d32f62857da6890347ff25fd00e409afeb108e9504842dab3ef5",
+        "0644"
+      ],
+      "references/shared/handoff.md": [
+        "4bf49abaffc2c0c7ac9a53d3732c74a2f53654748ce121f2ec815f90f936dbb1",
+        "0644"
+      ],
+      "references/shared/orchestration.md": [
+        "ca5b660b41c7577795a2b3fe3a87e07dbb16ee43858433e1266da96910a1da59",
+        "0644"
+      ],
+      "references/shared/scope.md": [
+        "0452a1512660cea94edfebae45832c983057458359a8ba0894f38abe31a9d3d5",
+        "0644"
+      ],
+      "references/shared/verification.md": [
+        "dea2f9d48721c2be0433cf9498fb16cd9275f609eab4dabe45a1303a1a2b5a8e",
+        "0644"
+      ]
+    }
+  }
+}
