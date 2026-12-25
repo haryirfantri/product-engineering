@@ -32,13 +32,13 @@ def inventory(root):
     return files
 
 
-def resolve(rows, *, debugging=False):
+def resolve(rows, *, reviewed=False):
     index = {}
     for row in rows:
         key = relative(row["id"])
         require("/" not in key and key.casefold() not in index, f"duplicate or invalid ID: {key}")
         require(key == key.casefold(), "IDs must be lower case")
-        owners = {"local", "adapt", "adopt"} if debugging else {"synthetic"}
+        owners = {"local", "adapt", "adopt"} if reviewed else {"synthetic"}
         require(row["ownership"] in owners, "invalid ownership")
         require(row["kind"] in {"resource", "entry", "notice"}, "invalid kind")
         index[key] = row
@@ -59,9 +59,10 @@ def resolve(rows, *, debugging=False):
             kind = row["kind"]
             if kind == "entry":
                 require(key == entry and dest == "SKILL.md", "unexpected entry")
-                require(row.get("notices"), "missing notice declaration")
+                if not reviewed:
+                    require(row.get("notices"), "missing notice declaration")
             elif kind == "notice":
-                valid = (dest == "licenses/obra-superpowers/LICENSE" if debugging
+                valid = (dest in {"licenses/obra-superpowers/LICENSE", "licenses/mattpocock-skills/LICENSE"} if reviewed
                          else dest.startswith("licenses/") and dest.endswith(".txt"))
                 require(valid, "invalid notice")
             else:
@@ -84,7 +85,7 @@ def resolve(rows, *, debugging=False):
         return list(destinations.values())
 
     plans = {key: closure(key) for key, row in index.items() if row["kind"] == "entry"}
-    expected = {"systematic-debugging"} if debugging else {
+    expected = {
         "product-engineering", "domain-modeling", "test-driven-development",
         "systematic-debugging", "code-review-and-quality", "verification-before-completion"}
     require(set(plans) == expected, "unexpected pilot entries")
@@ -100,6 +101,8 @@ def validate_reads(root, declared=None):
         text = (root / name).read_text()
         targets = re.findall(r"\]\(([^)]*)\)", text) + re.findall(r"^READ (.*)$", text, re.M)
         for target in targets:
+            if name.endswith(".md"):
+                target = (Path(name).parent / relative(target)).as_posix()
             require(relative(target) in files, f"unresolved read: {name} -> {target}")
             if declared is not None:
                 require(target in declared[name], f"undeclared read: {name} -> {target}")

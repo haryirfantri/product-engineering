@@ -1,0 +1,41 @@
+--- a/skills/engineering/domain-modeling/GLOSSARY-FORMAT.md
++++ b/skills/engineering/domain-modeling/GLOSSARY-FORMAT.md
+@@ -12 +12 @@
+-**Order**:
++**Order**
+@@ -16 +16 @@
+-**Invoice**:
++**Invoice**
+@@ -20 +20 @@
+-**Customer**:
++**Customer**
+@@ -28 +28 @@
+-- **Keep definitions tight.** One or two sentences max. Define what it IS, not what it does.
++- **Keep definitions tight.** One or two sentences max. Define the concept directly.
+@@ -33 +33 @@
+-## Single vs multi-context repos
++## Example contexts
+@@ -35,12 +35 @@
+-**Single context (most repos):** One `GLOSSARY.md` at the repo root.
+-
+-**Multiple contexts:** A `GLOSSARY-MAP.md` at the repo root lists the contexts, where they live, and how they relate to each other:
+-
+-```md
+-# Glossary Map
+-
+-## Contexts
+-
+-- [Ordering](./src/ordering/GLOSSARY.md): receives and tracks customer orders
+-- [Billing](./src/billing/GLOSSARY.md): generates invoices and processes payments
+-- [Fulfillment](./src/fulfillment/GLOSSARY.md): manages warehouse picking and shipping
++A project may have one `GLOSSARY.md` or use a `GLOSSARY-MAP.md` to identify contexts. Example project paths include `src/ordering/GLOSSARY.md` and `src/billing/GLOSSARY.md`. They are examples only.
+@@ -53,9 +41,0 @@
+-```
+-
+-The skill infers which structure applies:
+-
+-- If `GLOSSARY-MAP.md` exists, read it to find contexts
+-- If only a root `GLOSSARY.md` exists, single context
+-- If neither exists, create a root `GLOSSARY.md` lazily when the first term is resolved
+-
+-When multiple contexts exist, infer which one the current topic relates to. If unclear, ask.
