@@ -1,6 +1,8 @@
 # Implementation Planning
 
-[Product Engineering](../archive/space-overview.md) · [Decision Log](../decisions/log.md) · [Evaluation](../engineering/evaluation.md)
+> **Historical context.** [D006 revision 3](../decisions/D006.md) supersedes earlier instructions about where to maintain decisions on adoption. Status statements below reflect the original design discussion.
+
+[Product Engineering](../README.md) · [Decision Log](../decisions/log.md) · [Evaluation](../engineering/evaluation.md)
 
 **P001–P008 accepted · Option C.** [P007](P007.md) establishes a six-file M0 baseline for review and two initial issues for M1 and M2 after merge. [P008 · Pilot execution strategy](P008.md) sets the run order for matched Codex trials, starting with DBG-01 through DBG-05 before expanding to the full matrix. GitHub initialization and pilot trials have not started.
 
@@ -17,4 +19,4 @@
 | [P007 · GitHub initialization](P007.md) | What belongs in the first repository baseline and issue set? | Accepted · C |
 | [P008 · Pilot execution strategy](P008.md) | How will Codex trials run and how will results be reported? | Accepted · C |
 
-These are planning topics. [D001–D019](../decisions/log.md) remain the accepted design. Apply [D007](../discussions/README.md) to significant choices. Keep rationale in Space and carry concise, versioned rules into the repository under D006 when implementation is authorized.
+These are planning topics. [D001–D019](../decisions/log.md) remain the accepted design. Apply [D007](../discussions/README.md) to significant choices. Maintain accepted rationale alongside the decision log and keep release summaries versioned under [D006](../decisions/D006.md).

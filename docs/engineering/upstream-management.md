@@ -24,7 +24,7 @@ Under [D012](../decisions/D012.md), apply [D018](../decisions/D018.md) to distin
 
 4. **Validate** the staged collection. Review changes to automatic triggers, permissions, tool requirements and behavior alongside the text diff.
 
-5. **Release** the updated files, patches, lock entries and attribution together after review. Tag the tested version and record behavior changes in the changelog. Under [D006](../decisions/D006-history.md), reconcile changed decision revisions, release summaries, packaged instructions and scoped evidence before tagging. Withhold unsupported claims under D019 and preserve prior release records.
+5. **Release** the updated files, patches, lock entries and attribution together after review. Tag the tested version and record behavior changes in the changelog. Under [D006](../decisions/D006.md), reconcile changed decision revisions, release summaries, packaged instructions and scoped evidence before tagging. Withhold unsupported claims under D019 and preserve prior release records.
 
 For example, updating frontend guidance should leave the testing workflow at its existing revision. If a shared accessibility checklist changes, test both consumers before accepting that update. To roll back, reinstall the last known-good tag with its matching lock file.
 

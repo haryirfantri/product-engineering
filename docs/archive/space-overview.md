@@ -1,5 +1,7 @@
 # Product Engineering
 
+> **Historical context.** [D006 revision 3](../decisions/D006.md) supersedes earlier instructions about where to maintain decisions on adoption. Status statements below reflect the original design discussion.
+
 Product Engineering is an engineering methodology with directly callable specialists, designed for use across AI models and harnesses. [Validation starts in Codex, followed by Claude Code and Antigravity](../decisions/D014.md). The six-entry pilot has not run.
 
 Target repository · [haryirfantri/product-engineering](https://github.com/haryirfantri/product-engineering)

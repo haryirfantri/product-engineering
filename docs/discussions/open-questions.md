@@ -1,5 +1,7 @@
 # Open Questions
 
+> **Historical context.** [D006 revision 3](../decisions/D006.md) supersedes earlier instructions about where to maintain decisions on adoption. Status statements below reflect the original design discussion.
+
 [Product Engineering](../archive/space-overview.md) / [Discussion](README.md) · Design discussion · 25 December 2026
 
 ## Settled · D011 verification ownership
@@ -8,7 +10,7 @@
 
 ## Settled · D006 documentation authority
 
-[D006](../decisions/D006-history.md) accepts Option C. Follow accepted decisions for design and the applicable revision for a release. Escalate conflicting accepted requirements through D007. A newer edit alone cannot supersede an accepted rule.
+[D006 revision 3](../decisions/D006.md) replaces the [earlier Option C](../decisions/D006-history.md) on merge. Follow accepted decisions for design and the applicable revision for a release. Escalate conflicting accepted requirements through D007. A newer edit alone cannot supersede an accepted rule.
 
 ## Settled · D001 meaningful regression
 

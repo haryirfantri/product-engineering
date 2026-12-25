@@ -1,5 +1,13 @@
 # Decision Log
 
+> **Historical context.** [D006 revision 3](D006.md) supersedes earlier instructions about where to maintain decisions on adoption. Status statements below reflect the original design discussion.
+
+## Amendment of 25 December 2026
+
+[**D006 revision 3 · Repository authority**](D006.md) moves accepted design and rationale into version control when this migration merges. Release summaries, artifact identity and evidence retain their distinct roles. The earlier table and revision history follow intact.
+
+## Original record
+
 [Product Engineering](../archive/space-overview.md) / [Discussion](../discussions/README.md) · Design discussion · 25 December 2026
 
 All nineteen decisions were accepted on 25 December 2026. D001–D005 and D008–D010 govern agent behavior. D006 governs documentation and D007 governs design decisions. D011 governs upstream ownership. D012 governs portable packaging and model and harness independence. D013 governs workflow compatibility. D014 sets the validation order. D015 governs regression evidence. D016 governs skill selection. D017 governs evaluation disagreements. D018 governs standalone capabilities and specialist dependencies. D019 separates evaluation outcomes, workflow compatibility and release readiness. [P001](../planning/P001.md) sets the accepted pilot scope. No pilot trials have run.

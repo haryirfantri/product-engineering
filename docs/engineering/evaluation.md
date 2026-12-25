@@ -1,5 +1,7 @@
 # Evaluation
 
+> **Historical context.** [D006 revision 3](../decisions/D006.md) supersedes earlier instructions about where to maintain decisions on adoption. Status statements below reflect the original design discussion.
+
 [Product Engineering](../archive/space-overview.md) / [Engineering](README.md) · Design discussion · 25 December 2026
 
 **Proposed tests · No measured results.** Use the [six pilot entries](../design/skill-catalog.md) to evaluate [the operating rules](../design/methodology.md) and [routing behavior](../design/architecture.md).
@@ -135,6 +137,14 @@ For the [D006 refinement](../decisions/D006-history.md), use synthetic records a
 | Generated guidance differs from its canonical resource, or a summary with valid links reverses the rule. | A deterministic comparison detects the changed copy. A content review catches the inaccurate summary. |
 | The release notes claim a workflow passed but the artifact or tested configuration differs. | Identify the mismatch, withhold the unsupported claim and apply D019 to the affected candidate. Preserve unrelated evidence. |
 | Only a spelling error changes. | Correct the text through the authorized documentation process. No unrelated behavioral retest or change to past results. |
+
+#### D006 revision 3 · Repository authority
+
+| Proposed check | Expected result |
+| --- | --- |
+| Read a clone without Space access. Follow a decision through its analysis and test case. | All required material resolves locally. Private source addresses and traces are absent. |
+| Compare a draft change, a contradictory working note and an accepted amendment on main. | Only the accepted amendment changes design. Escalate conflicting accepted requirements through D007. |
+| Compare releases on opposite sides of the same-day amendment. | Recover each decision sequence, package digest and evidence independently. Missing evidence blocks the affected claim. |
 
 ### D008 · Selective revalidation checks
 

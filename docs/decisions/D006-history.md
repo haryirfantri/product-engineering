@@ -1,5 +1,7 @@
 # D006 · Documentation authority
 
+> **Historical context.** [D006 revision 3](D006.md) supersedes earlier instructions about where to maintain decisions on adoption. Status statements below reflect the original design discussion.
+
 [Discussion](../discussions/README.md) · [Decision Log](log.md) · D007 assessment · 25 December 2026
 
 **Refinement accepted · Option C · 25 December 2026.** Keep accepted design decisions in Space. Give each release a self-contained, versioned account of the rules it implements and the evidence behind its support claims.

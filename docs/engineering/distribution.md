@@ -1,5 +1,7 @@
 # Distribution
 
+> **Historical context.** [D006 revision 3](../decisions/D006.md) supersedes earlier instructions about where to maintain decisions on adoption. Status statements below reflect the original design discussion.
+
 [Product Engineering](../archive/space-overview.md) / [Engineering](README.md) · Design discussion · 25 December 2026
 
 ## Distribution model
@@ -30,7 +32,7 @@ Apply [D011 selective ownership](../decisions/D011.md) file by file. Preserve co
 | `scripts/`, `evaluations/scenarios/`, `docs/decisions/` | Maintainer commands for synchronization, validation, packaging and evaluation, disposable test cases and decision references. Exclude maintainer tooling from the runtime. |
 | `dist/` | Disposable package output built from the declared file list. Never edit generated copies by hand. |
 
-Under [D006](../decisions/D006-history.md), keep concise release guidance in `docs/decisions/`. Include the decision ID, unique amendment revision, rule, affected components, scenarios and known gaps. The release must be understandable without Space access. Keep private discussion and restricted traces out of distributed material. Link test results to the exact commit and artifact digest.
+Under [D006](../decisions/D006.md), keep concise release guidance in `docs/decisions/`. Include the decision ID, unique amendment revision, rule, affected components, scenarios and known gaps. The release must be understandable without Space access. Keep private discussion and restricted traces out of distributed material. Link test results to the exact commit and artifact digest.
 
 The [six-entry pilot list](../design/skill-catalog.md) defines the [P001](../planning/P001.md) deliverables. Build one complete collection and six independently extractable packages. Verify clean and overlapping Codex profiles, upgrades, rollback and removal. Package all required references, templates and audited scripts for each chosen skill. Exclude unrelated files. Keep one discoverable copy of each skill. Store local modifications to imported files in `patches/` so an update can replay them. Keep the locally authored routing logic in `skills/product-engineering/`. The [P006 import list](../planning/P006.md#section-12) limits the pilot to three adapted private engineering references plus their applicable notices and attribution. No upstream executables, hooks or manifests ship.
 
