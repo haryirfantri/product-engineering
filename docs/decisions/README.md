@@ -1,6 +1,6 @@
 # Design rules for the pilot
 
-See the [full decision log and revision history](log.md) and the [D006 amendment](D006.md). The pilot checks below describe intended coverage as of 25 December 2026. Consult milestone evidence for actual observations. The checks below specify what remains to be demonstrated. Use the decision ID, dated change and Git revision together when citing this snapshot.
+See the [full decision log and revision history](log.md) and the [D006 amendment](D006.md). The pilot checks below describe intended coverage as of 25 December 2026. Consult milestone evidence for actual observations and remaining gaps. Use the decision ID, dated change and Git revision together when citing this snapshot.
 
 | Decision and applied revision | Component and rule | Check still needed |
 | --- | --- | --- |

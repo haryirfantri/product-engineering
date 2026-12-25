@@ -17,6 +17,10 @@ All 427 Space link occurrences became relative links. Eight distinct block targe
 
 The original `engineering-skills-proposal-live.md` version 3 after D005 was a separate private Library link. Its body was unavailable as a Page attachment. Its name and place in the history are retained. Do not reconstruct it from later summaries. If supplied, review disclosure and checksum it before adding a historical copy. No Page comment threads were returned. This captures accessible content and recorded revision history, without a per-keystroke editor history, private chat transcripts, raw trial traces or account identifiers.
 
+## Source audit
+
+The [migration audit](knowledge-migration-audit.md) reread all accessible content and verified the import against the sources. It records additional authority and navigation corrections and the unavailable original proposal separately.
+
 ## Review and recovery
 
 1. Compare the [inventory](../archive/sources.md) with the import commit. Follow a plan, decision amendment and evaluation case from a clean clone. Check content meaning separately from link integrity.

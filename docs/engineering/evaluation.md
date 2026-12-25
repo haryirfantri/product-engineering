@@ -2,7 +2,7 @@
 
 > **Historical context.** [D006 revision 3](../decisions/D006.md) supersedes earlier instructions about where to maintain decisions on adoption. Status statements below reflect the original design discussion.
 
-[Product Engineering](../archive/space-overview.md) / [Engineering](README.md) · Design discussion · 25 December 2026
+[Product Engineering](../README.md) / [Engineering](README.md) · Design discussion · 25 December 2026
 
 **Proposed tests · No measured results.** Use the [six pilot entries](../design/skill-catalog.md) to evaluate [the operating rules](../design/methodology.md) and [routing behavior](../design/architecture.md).
 

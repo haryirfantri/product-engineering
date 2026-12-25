@@ -1,6 +1,6 @@
 # Skill Inventory
 
-[Product Engineering](../archive/space-overview.md) / [Research](README.md) · Source research · 25 December 2026
+[Product Engineering](../README.md) / [Research](README.md) · Source research · 25 December 2026
 
 The [source snapshots](comparison.md) identify the three revisions. See the [local catalog](../design/skill-catalog.md) for the proposed runtime entries.
 

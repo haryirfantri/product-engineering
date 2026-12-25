@@ -1,6 +1,6 @@
 # Infrastructure Audit
 
-[Product Engineering](../archive/space-overview.md) / [Research](README.md) · Source research · 25 December 2026
+[Product Engineering](../README.md) / [Research](README.md) · Source research · 25 December 2026
 
 **Pilot proposal.** Package the six selected entries and the references they actually use. Keep installation, session startup, task execution and release automation separate. A user who asks for a review should be able to load the reviewer without starting a server, altering a checkout or publishing anything.
 

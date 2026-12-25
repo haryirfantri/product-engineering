@@ -1,6 +1,6 @@
 # File Index
 
-[Product Engineering](../archive/space-overview.md) / [Research](README.md) · Source research · 25 December 2026
+[Product Engineering](../README.md) / [Research](README.md) · Source research · 25 December 2026
 
 [Source snapshots](comparison.md) · [Audit coverage](infrastructure.md)
 

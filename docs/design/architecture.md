@@ -1,6 +1,6 @@
 # Architecture
 
-[Product Engineering](../archive/space-overview.md) / [Design](README.md) · Design discussion · 25 December 2026
+[Product Engineering](../README.md) / [Design](README.md) · Design discussion · 25 December 2026
 
 ## Accepted behavior · [D001–D002](../decisions/log.md)
 

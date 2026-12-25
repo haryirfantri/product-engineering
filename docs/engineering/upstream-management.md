@@ -1,6 +1,6 @@
 # Upstream Management
 
-[Product Engineering](../archive/space-overview.md) / [Engineering](README.md) · Design discussion · 25 December 2026
+[Product Engineering](../README.md) / [Engineering](README.md) · Design discussion · 25 December 2026
 
 Use the [pinned sources](../research/comparison.md) and [file index](../research/file-index.md) to identify imported files. The inventory is broader than the set distributed to users.
 

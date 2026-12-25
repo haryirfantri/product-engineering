@@ -6,7 +6,9 @@
 
 [**D006 revision 3 · Repository authority**](D006.md) moves accepted design and rationale into version control when this migration merges. Release summaries, artifact identity and evidence retain their distinct roles. The earlier table and revision history follow intact.
 
-## Original record
+Until merge, follow the prior [Option C authority rule](D006-history.md). On adoption, apply [D006-2026-12-25-03](D006.md) to the accepted log and linked analyses on main. See the amendment lineage there for the earlier same-day revisions.
+
+## Original Space record (historical)
 
 [Product Engineering](../archive/space-overview.md) / [Discussion](../discussions/README.md) · Design discussion · 25 December 2026
 
@@ -19,7 +21,7 @@ All nineteen decisions were accepted on 25 December 2026. D001–D005 and D008�
 | D003 | [Contextual judgment](../design/methodology.md) | Ask immediately or assume every report requests a fix | Investigate first. Apply [contextual continuity](D003.md) to the same unresolved outcome within existing authorization. Preserve the user’s intended outcome across the conversation. Reassess authorization when the scope changes. |
 | D004 | [Risk-based autonomy](../design/methodology.md) | Require approval at every risk increase or proceed through all consequences | [Evidence-driven autonomy](D004.md). Authorization determines what the agent may do. Risk determines the rigor required. Evidence determines when the agent is ready to proceed. |
 | D005 | [Tiered review](../design/methodology.md) | Require independent review for every Deep task or always accept self-review | [Contextual independence](D005.md) permits fresh, separate same-model assessment with disclosed limitations. Self-review remains distinct. Stricter project rules apply. |
-| D006 | [Modular documentation and authority](D006-history.md) | Keep one proposal or split only research from design | Space governs accepted design. Git records the rules for each release. Inspect the exact artifact for shipped instructions and scoped evidence for behavior. Keep the 14 Markdown files and the original proposal as historical snapshots. |
+| D006 | [Modular documentation and authority](D006-history.md) (prior rule, see [revision 3](D006.md)) | Keep one proposal or split only research from design | Space governs accepted design. Git records the rules for each release. Inspect the exact artifact for shipped instructions and scoped evidence for behavior. Keep the 14 Markdown files and the original proposal as historical snapshots. |
 | D007 | [Upstream-informed design and independent assessment](../discussions/README.md) | Follow one repository, combine by majority or design from scratch | Examine all three pinned sources, weigh alternatives against project objectives, explain the synthesis and define tests. Review D001–D005 individually before handoffs. |
 | D008 | [Selective revalidation](D008.md) | Always reproduce or trust the previous summary | A reliable, documented failure counts as the failing TDD step when the exact test, relevant code including local edits, inputs and environment demonstrably match. Otherwise run the smallest sufficient safe check. Verify the current result before claiming success. |
 | D009 | [Adaptive persistence](D009.md) | Save only on request or maintain a dedicated store for every workflow | Update authorized records at milestones and provide portable handoffs when needed. Leave storage to existing systems. |
