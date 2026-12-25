@@ -8,7 +8,8 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
-from adapters.codex.live import environment, execute, observed_call, stop_client
+from adapters.codex.live import environment, execute, observed_call, run, stop_client
+from adapters.codex.m4 import ENTRIES, invoke
 from adapters.codex.trials import Trial, candidate, tools
 from scripts.debug_package import NAME, extract, package
 from scripts.file_probe import watch
@@ -39,6 +40,39 @@ class LiveCart(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "sign-in"):
                     execute(SimpleNamespace(stdin=StringIO()), None, {}, None, None)
                 self.assertEqual(rpc.call_count, 3)
+
+    def test_live_run_rejects_symlinked_skills_before_installing(self):
+        home = self.home / "m3-auth.test"
+        profile = home / "profile"
+        home.mkdir(mode=0o700)
+        profile.mkdir()
+        outside = self.home / "unrelated-skills"
+        outside.mkdir()
+        (profile / "skills").symlink_to(outside, target_is_directory=True)
+
+        with patch("adapters.codex.live.subprocess.check_output") as codex:
+            codex.side_effect = AssertionError("unexpected client startup")
+            with self.assertRaisesRegex(ValueError, "skills directory"):
+                run(home, "DBG-01")
+        self.assertEqual(list(outside.iterdir()), [])
+
+    def test_m4_rechecks_skills_before_cleanup(self):
+        home = self.home / "m4-auth.test"
+        profile = home / "profile"
+        home.mkdir(mode=0o700)
+        profile.mkdir()
+        outside = self.home / "unrelated-skills"
+        entry = outside / ENTRIES["domain"]
+        extract(package(name=ENTRIES["domain"]), entry)
+
+        def replace_skills(*args, **kwargs):
+            (profile / "skills").symlink_to(outside, target_is_directory=True)
+            return {}
+
+        with patch("adapters.codex.m4.run", side_effect=replace_skills):
+            with self.assertRaisesRegex(ValueError, "skills directory"):
+                invoke(home, "domain", "terms", "mock-model", "")
+        self.assertTrue((entry / "SKILL.md").is_file())
 
     def test_read_boundary_and_scope(self):
         trial = self.trial("DBG-01")

@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import shutil
 
-from adapters.codex.live import run
+from adapters.codex.live import disposable_entry, run
 from adapters.codex.trials import FIXTURE, Trial, tools, check
 from scripts.file_probe import watch
 from tempfile import TemporaryDirectory
@@ -126,14 +126,15 @@ def calibrate():
 
 def invoke(home, key, case, model, prior):
     name = ENTRIES[key]
-    require(not home.is_symlink() and home.name.startswith("m4-auth."), "dedicated M4 home required")
+    require(home.name.startswith("m4-auth."), "dedicated M4 home required")
     require(case in COMMON or case in CASES[key], "unknown case")
     require((case == "resume") == bool(prior), "only resume accepts handoff text")
-    entry = home / "profile" / "skills" / name
-    require(not entry.exists() and not entry.is_symlink(), "unexpected existing entry")
+    entry = disposable_entry(home, name)
+    require(not entry.exists(), "unexpected existing entry")
     calibration = calibrate()
     result = run(home, case, model, prior, name=name, factory=EntryTrial)
     result["observer"] = calibration
+    require(disposable_entry(home, name) == entry, "disposable skill entry moved")
     require(inventory(entry) == package(name=name)[1], "entry changed")
     shutil.rmtree(entry)
     return result

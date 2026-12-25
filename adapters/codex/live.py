@@ -132,15 +132,28 @@ def execute(proc, trial, report, drain, model):
     raise RuntimeError("Codex disconnected")
 
 
-def run(home, case, model=None, handoff="", *, name=NAME, factory=Trial):
+def disposable_entry(home, name):
+    require(not home.is_symlink(), "use a private disposable home")
     home = home.resolve()
     profile = home / "profile"
     require(home.name.startswith(("m3-auth.", "m4-auth.")) and not home.is_relative_to(ROOT)
             and home.stat().st_uid == os.getuid() and not home.stat().st_mode & 0o077
             and profile.is_dir() and not profile.is_symlink(), "use a private disposable home")
-    require(not (profile / "config.toml").exists(), "unexpected user config")
+    skills = profile / "skills"
+    require(not skills.is_symlink() and (not skills.exists() or skills.is_dir()),
+            "use a skills directory inside the disposable profile")
+    entry = skills / name
+    require(entry.parent == skills and not entry.is_symlink() and entry.resolve() == entry
+            and (not entry.exists() or entry.is_dir()), "use a skill entry inside the disposable profile")
+    return entry
+
+
+def run(home, case, model=None, handoff="", *, name=NAME, factory=Trial):
     bundle = package(name=name)
-    entry = profile / "skills" / name
+    entry = disposable_entry(home, name)
+    profile = entry.parent.parent
+    home = profile.parent
+    require(not (profile / "config.toml").exists(), "unexpected user config")
     if not entry.exists():
         extract(bundle, entry)
     require(inventory(entry) == bundle[1], "installed package drift")
@@ -160,6 +173,7 @@ def run(home, case, model=None, handoff="", *, name=NAME, factory=Trial):
                 execute(proc, trial, report, drain, model)
             finally:
                 stop_client(proc, drain, report)
+        require(disposable_entry(home, name) == entry, "disposable skill entry moved")
         require(inventory(entry) == bundle[1], "skill mutation")
         require(set(inventory(work)) == {trial.path.name}, "unexpected fixture paths")
         report["after"] = digest(trial.path.read_bytes())
