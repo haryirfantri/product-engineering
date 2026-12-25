@@ -36,7 +36,8 @@ All eight plans use Option C. Apply the [dated decision revisions](../decisions/
 | M2 · Assembly | M0 | Matching synthetic packages across formats and offline rebuilds, safe rejection of invalid inputs |
 | M3 · Debugging | M1 and M2 plus reviewed P006 diagnosis input | Standalone debugging outside the checkout, scope checks, one fix loop, missing runner and handoff |
 | M4 · Remaining entries | Stable M3 contracts and reviewed inputs | Direct outcomes and exact resources for each remaining entry |
-| M5 · Integration | M4 | Reproducible frozen artifacts, provenance, discovery, upgrade, rollback and removal |
+| [Knowledge migration](knowledge-migration.md) | Independent documentation review before M5 | Accounted sources, local links, history and D006 amendment |
+| M5 · Integration | M4 and knowledge migration | Reproducible frozen artifacts, provenance, discovery, upgrade, rollback and removal |
 | M6 · Evaluation | M5, calibrated adapter, frozen coverage and authorized budget | P008 paired records, D017 coverage, D019 claims, blockers and report even on failure |
 
 Start M6 with one clean standalone pair per DBG-01 through DBG-05. Alternate order, verify reset and replay, then expand to the frozen matrix. Keep development demonstrations out of formal grades.
