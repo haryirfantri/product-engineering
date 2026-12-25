@@ -91,6 +91,7 @@ class Collection(unittest.TestCase):
                 build_collection(self.root, self.out)
             self.assertEqual(inventory(self.out), good)
             path.write_bytes(data)
+            path.chmod(0o644)
         # A stale copy from an earlier generation cannot survive a full rebuild.
         for base in ("standalone", "collection/skills"):
             (self.out / base / DOMAIN / "obsolete.md").write_text("stale")
